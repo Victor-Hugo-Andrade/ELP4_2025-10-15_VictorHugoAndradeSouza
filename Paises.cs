@@ -6,24 +6,24 @@ using System.Threading.Tasks;
 
 namespace ELP4PAISESS
 {
-    internal class Paises : Pai
+    internal class Paises: Pai
     {
         protected string pais;
         protected string sigla;
         protected string ddi;
         protected string moeda;
 
-        public Paises() : base()
+        public Paises(): base()
         {
-
+            
             pais = string.Empty;
             sigla = string.Empty;
             ddi = string.Empty;
             moeda = string.Empty;
         }
-
-        public Paises(int codigo, DateTime datcad, DateTime datalt, string pais, string sigla, string ddi, string moeda)
-         : base(codigo, datcad, datalt)
+   
+           public Paises(int codigo, DateTime datcad, DateTime datalt, string pais, string sigla, string ddi, string moeda)
+            : base(codigo, datcad, datalt)
         {
             this.pais = pais;
             this.sigla = sigla;
@@ -33,7 +33,7 @@ namespace ELP4PAISESS
 
         public string Pais
         {
-            get => pais;
+            get => pais; 
             set => pais = value;
 
         }
@@ -48,7 +48,7 @@ namespace ELP4PAISESS
         {
             get => ddi;
             set => ddi = value;
-        }
+        }   
         public string Moeda
         {
             get => moeda;

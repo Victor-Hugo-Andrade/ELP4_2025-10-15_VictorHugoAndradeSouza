@@ -8,13 +8,13 @@ using System.Windows.Forms;
 
 namespace ELP4PAISESS
 {
-
+  
     public partial class FrmConsEstados : ELP4PAISESS.FrmConsultas
     {
         FrmCadEstados oFrmCadEstados;
         Estados oEstados;
         CtrlEstados aCtrlEstados;
-
+        
         public FrmConsEstados()
         {
             InitializeComponent();
@@ -54,8 +54,8 @@ namespace ELP4PAISESS
 
             oFrmCadEstados.ShowDialog();
         }
-
-
+        
+        
 
     }
 }

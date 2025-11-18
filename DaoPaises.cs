@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
-using System.Data.SqlClient;
+using System.Data.SqlClient; 
 
 namespace ELP4PAISESS
 {
-    internal class DaoPaises : DAO
+    internal class DaoPaises:DAO
     {
 
         public override string Excluir(object obj)

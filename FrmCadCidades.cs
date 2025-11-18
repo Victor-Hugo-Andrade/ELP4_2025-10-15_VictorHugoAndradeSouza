@@ -17,9 +17,9 @@ namespace ELP4PAISESS
         }
         public void setFrmConsEstados(object obj)
         {
-            if (obj != null)
+           if (obj != null)
             {
-                ofrmConsEstados = (FrmConsEstados)obj;
+               ofrmConsEstados = (FrmConsEstados)obj;
             }
         }
     }

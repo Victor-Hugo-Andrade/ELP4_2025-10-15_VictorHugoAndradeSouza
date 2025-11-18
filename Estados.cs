@@ -6,16 +6,16 @@ using System.Threading.Tasks;
 
 namespace ELP4PAISESS
 {
-    internal class Estados : Pai
+    internal class Estados:Pai
     {
         protected string estado;
         protected string uf;
         public Paises oPais;
-        public Estados() : base()
+        public Estados():base()
         {
             estado = "";
             uf = string.Empty;
-
+           
         }
 
         public Estados(int codigo, DateTime datcad, DateTime datalt, string estado, string uf, Paises oPais)
@@ -23,7 +23,7 @@ namespace ELP4PAISESS
         {
             this.estado = estado;
             this.uf = uf;
-
+           
         }
 
         public string Estado
@@ -36,7 +36,7 @@ namespace ELP4PAISESS
         {
             get => uf;
             set => uf = value;
-        }
-
+        }   
+       
     }
 }

@@ -8,23 +8,23 @@ using System.Windows.Forms;
 
 namespace ELP4PAISESS
 {
-
+     
     public partial class FrmCadPaises : ELP4PAISESS.FrmCadastros
     {
         FrmCadPaises oFrmCadPaises;
-        Paises oPais;
+        Paises oPais;   
         CtrlPaises aCtrlPaises;
         public FrmCadPaises()
         {
             InitializeComponent();
         }
 
-
+        
         public override void ConhecaObj(object obj, object ctrl)
         {
-            if (obj != null)
+            if (obj != null)    
                 oPais = (Paises)obj;
-            if (ctrl != null)
+             if (ctrl != null)
             {
                 aCtrlPaises = (CtrlPaises)ctrl;
             }
@@ -36,14 +36,14 @@ namespace ELP4PAISESS
             oPais.Sigla = this.txtSigla.Text;
             oPais.Ddi = this.txtDDI.Text;
             oPais.Moeda = this.txtMoeda.Text;
-            MessageBox.Show(aCtrlPaises.Salvar(oPais));
-
+            MessageBox.Show( aCtrlPaises.Salvar(oPais));
+            
 
         }
 
         public override void CarregarTxt()
         {
-            this.txtCodigo.Text = "0";
+            this.txtCodigo.Text = "0"; 
             this.txtPais.Text = oPais.Pais;
             this.txtSigla.Text = oPais.Sigla;
             this.txtDDI.Text = oPais.Ddi;
@@ -59,7 +59,7 @@ namespace ELP4PAISESS
         }
         public override void BloquearTxt()
         {
-
+           
             this.txtPais.Enabled = false;
             this.txtSigla.Enabled = false;
             this.txtDDI.Enabled = false;

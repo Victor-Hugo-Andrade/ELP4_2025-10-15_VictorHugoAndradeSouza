@@ -6,22 +6,22 @@ using System.Threading.Tasks;
 
 namespace ELP4PAISESS
 {
-    internal class CtrlEstados : Controller
+    internal class CtrlEstados:Controller
     {
-        ColecoesEstados aColEstados;
-        DaoEstados aDaoEstados;
+       ColecoesEstados aColEstados;
+       DaoEstados aDaoEstados;
 
         public CtrlEstados()
         {
-            aColEstados = new ColecoesEstados();
-            aDaoEstados = new DaoEstados();
+             aColEstados = new ColecoesEstados();
+             aDaoEstados = new DaoEstados();
         }
 
         public override string Salvar(object obj)
         {
             return null;
             // base.Salvar(obj);
-            return aDaoEstados.Salvar(obj);
+             return aDaoEstados.Salvar(obj);
 
         }
 

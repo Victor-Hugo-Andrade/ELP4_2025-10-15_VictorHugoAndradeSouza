@@ -15,23 +15,23 @@ namespace ELP4PAISESS
         FrmCadPaises oFrmCadPaises;
         FrmCadEstados oFrmCadEstados;
         FrmCadCidades oFrmCadCidades;
-
-        public Interfaces()
+        
+        public Interfaces ()
         {
-            oFrmConsPaises = new FrmConsPaises();
-            oFrmConsEstados = new FrmConsEstados();
-            oFrmConsCidades = new FrmConsCidades();
+           oFrmConsPaises = new FrmConsPaises();
+           oFrmConsEstados  = new FrmConsEstados();
+           oFrmConsCidades  = new FrmConsCidades();  
 
-            oFrmCadPaises = new FrmCadPaises();
-            oFrmCadEstados = new FrmCadEstados();
-            oFrmCadCidades = new FrmCadCidades();
+           oFrmCadPaises = new FrmCadPaises();
+           oFrmCadEstados = new FrmCadEstados();
+           oFrmCadCidades = new FrmCadCidades();
 
-            oFrmConsPaises.setFrmCadastro(oFrmCadPaises);
-            oFrmConsEstados.setFrmCadastro(oFrmCadEstados);
-            oFrmConsCidades.setFrmCadastro(oFrmCadCidades);
+           oFrmConsPaises.setFrmCadastro(oFrmCadPaises);
+           oFrmConsEstados.setFrmCadastro(oFrmCadEstados); 
+           oFrmConsCidades.setFrmCadastro(oFrmCadCidades);
 
-            oFrmCadEstados.setFrmConsPaises(oFrmConsPaises);
-            oFrmCadCidades.setFrmConsEstados(oFrmConsEstados);
+           oFrmCadEstados.setFrmConsPaises(oFrmConsPaises);
+           oFrmCadCidades.setFrmConsEstados(oFrmConsEstados);
         }
         public void PecaPaises(object obj, object ctrl)
         {
@@ -49,9 +49,9 @@ namespace ELP4PAISESS
         {
             oFrmConsCidades.ConhecaObj(obj, ctrl);
             oFrmConsCidades.ShowDialog();
-        }
+        }   
 
-
+        
 
     }
 }

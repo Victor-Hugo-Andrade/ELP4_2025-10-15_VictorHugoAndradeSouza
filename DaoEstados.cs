@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace ELP4PAISESS
 {
-    internal class DaoEstados : DAO
+    internal class DaoEstados:DAO
     {
         public override string Excluir(object obj)
         {

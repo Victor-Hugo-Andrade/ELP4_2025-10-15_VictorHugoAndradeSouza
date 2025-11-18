@@ -6,9 +6,9 @@ using System.Threading.Tasks;
 
 namespace ELP4PAISESS
 {
-    internal class CtrlPaises : Controller
+    internal class CtrlPaises:Controller 
     {
-        ColecoesPaises aColPaises;
+        ColecoesPaises aColPaises; 
         DaoPaises aDaoPaises;
 
         public CtrlPaises()
@@ -19,12 +19,12 @@ namespace ELP4PAISESS
 
         public override string Salvar(object obj)
         {
-            // base.Salvar(obj);
-            return aDaoPaises.Salvar(obj);
+             // base.Salvar(obj);
+             return aDaoPaises.Salvar(obj);
+            
+        }   
 
-        }
-
-        public override string Excluir(object obj)
+        public override string Excluir(object obj)    
         {
             return aDaoPaises.Excluir(obj);
         }

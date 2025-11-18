@@ -9,7 +9,7 @@ namespace ELP4PAISESS
     internal class Controller
     {
 
-
+        
         public Controller()
         {
 
@@ -17,7 +17,7 @@ namespace ELP4PAISESS
 
         public virtual string Excluir(object obj)
         {
-            return null;
+            return null; 
         }
 
         public virtual string Salvar(object obj)
@@ -39,6 +39,6 @@ namespace ELP4PAISESS
             return new List<object>();
         }
 
-
+       
     }
 }

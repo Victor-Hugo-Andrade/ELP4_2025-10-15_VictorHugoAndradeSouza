@@ -35,7 +35,7 @@ namespace ELP4PAISESS
         {
 
             string aux;
-
+            
             oFrmCadPaises.ConhecaObj(oPais, aCtrlPaises);
             oFrmCadPaises.ShowDialog();
             oFrmCadPaises.LimparTxt();
@@ -45,48 +45,48 @@ namespace ELP4PAISESS
             oFrmCadPaises.btnSalvar.Text = "Excluir";
             oFrmCadPaises.ShowDialog();
             oFrmCadPaises.DesbloquearTxt();
-            oFrmCadPaises.btnSalvar.Text = aux;
+            oFrmCadPaises.btnSalvar.Text = aux;    
         }
-        public override void Alterar()
+        public  override void Alterar()
         {
             oFrmCadPaises.ConhecaObj(oPais, aCtrlPaises);
-
+                
             oFrmCadPaises.ShowDialog();
         }
 
         public override void CarregaLV()
         {
-            foreach (var oPais in aCtrlPaises.Listar()) ;
-            {
-                ListViewItem item = new ListViewItem(Convert.ToString(oPais.codigo));
-                item.SubItems.Add(oPais.Pais);
-                item.SubItems.Add(oPais.Sigla);
-                item.SubItems.Add(oPais.Ddi);
-                item.SubItems.Add(oPais.Moeda);
-                this.ListV.Items.Add(item);
+            foreach (var oPais in aCtrlPaises.Listar ());
+            { 
+            ListViewItem item = new ListViewItem(Convert.ToString(oPais.codigo));
+            item.SubItems.Add(oPais.Pais);
+            item.SubItems.Add(oPais.Sigla);
+            item.SubItems.Add(oPais.Ddi);
+            item.SubItems.Add(oPais.Moeda);
+            this.ListV.Items.Add(item);
             }
         }
         public override void setFrmCadastro(object obj)
         {
-            if (obj != null)
+            if (obj != null )
             {
-                oFrmCadPaises = (FrmCadPaises)obj;
+                oFrmCadPaises = (FrmCadPaises) obj; 
             }
         }
 
         public override void ConhecaObj(object obj, object ctrl)
         {
-            if (obj != null)
+            if(obj != null )
             {
                 oPais = (Paises)obj;
-                if (ctrl != null)
-                {
+            if (ctrl != null)
+            {
                     aCtrlPaises = (CtrlPaises)ctrl;
-                }
+            }
             }
         }
-
-
+      
+        
         protected void btnIncluir_Click(object sender, EventArgs e)
         {
             Incluir();
@@ -96,7 +96,7 @@ namespace ELP4PAISESS
         {
             Alterar();
         }
-
+         
         protected void btnExcluir_Click(object sender, EventArgs e)
         {
             Excluir();

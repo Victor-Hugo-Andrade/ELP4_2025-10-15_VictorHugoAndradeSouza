@@ -19,7 +19,7 @@ namespace ELP4PAISESS
         {
 
         }
-        public virtual void Incluir()
+        public virtual void Incluir ()
         {
         }
         public virtual void Excluir()
@@ -29,10 +29,10 @@ namespace ELP4PAISESS
         {
         }
 
-        public virtual void CarregaLV()
+        public virtual void CarregaLV() 
         {
         }
-        public virtual void setFrmCadastro(object obj)
+        public  virtual void setFrmCadastro(object obj)
         {
 
         }

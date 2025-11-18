@@ -15,11 +15,11 @@ namespace ELP4PAISESS
         Interfaces aInter = new Interfaces();
         Paises oPais = new Paises();
         Controller aCtrl = new Controller();
-        CtrlPaises aCtrlPaises = new CtrlPaises();
+        CtrlPaises aCtrlPaises = new CtrlPaises();  
         public FrmPrincipal()
         {
             InitializeComponent();
-
+            
         }
 
 
@@ -50,3 +50,4 @@ namespace ELP4PAISESS
         }
     }
 }
+    
