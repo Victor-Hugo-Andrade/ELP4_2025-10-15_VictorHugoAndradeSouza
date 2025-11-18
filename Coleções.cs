@@ -20,13 +20,13 @@ namespace ELP4PAISESS
         public virtual bool Remover(T item)
         {
             return alista.Remove(item);
-        }   
+        }
 
-        public virtual int Buscar  (T item)
+        public virtual int Buscar(T item)
         {
             return alista.IndexOf(item);
         }
-         public virtual T Acessar(int ind)
+        public virtual T Acessar(int ind)
         {
             if (ind >= 0 && ind < alista.Count)
             {
@@ -37,10 +37,23 @@ namespace ELP4PAISESS
                 throw new ArgumentOutOfRangeException(nameof(ind), "Index is out of range.");
             }
         }
+
+
+        public virtual void Atualizar(int ind, T item)
+        {
+            if (ind >= 0 && ind < alista.Count)
+            {
+                alista[ind] = item;
+            }
+            else
+            {
+                throw new ArgumentOutOfRangeException(nameof(ind), "Index is out of range.");
+            }
+        }
         public virtual int Tamanho()
         {
             return alista.Count;
-        }   
+        }
         public virtual void Imprimir()
         {
             foreach (var item in alista)

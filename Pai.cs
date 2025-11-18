@@ -50,6 +50,6 @@ namespace ELP4PAISESS
             set => datalt = value;
         }
 
-       
+
     }
 }

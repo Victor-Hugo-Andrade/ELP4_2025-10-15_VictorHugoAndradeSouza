@@ -19,11 +19,11 @@ namespace ELP4PAISESS
             InitializeComponent();
         }
 
-        public  void setFrmConsPaises(object obj)
+        public void setFrmConsPaises(object obj)
         {
-           if (obj != null)
+            if (obj != null)
             {
-               ofrmConsPaises = (FrmConsPaises)obj;
+                ofrmConsPaises = (FrmConsPaises)obj;
             }
         }
         public override void ConhecaObj(object obj, object ctrl)
@@ -35,12 +35,11 @@ namespace ELP4PAISESS
         {
             string obtnSair = ofrmConsPaises.btnSair.Text;
             ofrmConsPaises.btnSair.Text = "Selecionar";
-            ofrmConsPaises.ConhecaObj(oEstado.OPais, aCtrl);
+            ofrmConsPaises.ConhecaObj(oEstado.oPais, aCtrl);
             ofrmConsPaises.ShowDialog();
-            this.txtCodigoPais.Text = Convert.ToString(oEstado.OPais.Pais);
-            this.txtPais.Text = oEstado.OPais.Pais.ToString();
+            this.txtCodigoPais.Text = Convert.ToString(oEstado.oPais.Pais);
+            this.txtPais.Text = oEstado.oPais.Pais.ToString();
             ofrmConsPaises.btnSair.Text = obtnSair;
         }
-
     }
 }

@@ -15,11 +15,11 @@ namespace ELP4PAISESS
         Interfaces aInter = new Interfaces();
         Paises oPais = new Paises();
         Controller aCtrl = new Controller();
-        CtrlPaises aCtrlPaises = new CtrlPaises();  
+        CtrlPaises aCtrlPaises = new CtrlPaises();
         public FrmPrincipal()
         {
             InitializeComponent();
-            
+
         }
 
 
@@ -41,12 +41,12 @@ namespace ELP4PAISESS
 
         private void estadosToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            aInter.PecaEstados(oPais, aCtrl);
+            aInter.PecaEstados(oPais, aCtrlPaises);
         }
 
         private void cidadesToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            aInter.PecaCidades(oPais, aCtrl);
+            aInter.PecaCidades(oPais, aCtrlPaises);
         }
     }
 }

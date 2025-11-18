@@ -12,13 +12,14 @@ namespace ELP4PAISESS
         protected SqlConnection cnn;
         public DAO()
         {
+            cnn = Banco.Abrir();
         }
 
         public virtual string Excluir(object obj)
         {
 
 
-            // implementar 
+
             return "";
         }
 
@@ -27,13 +28,13 @@ namespace ELP4PAISESS
             Paises oPais = (Paises)obj;
             string msql = "", mOk = "";
             if (oPais.codigo == 0)
-            { 
+            {
                 msql = "INSERT INTO PAISES (PAIS,SIGLA,DDI,MOEDA) VALUES ('" + oPais.Pais + "','" + oPais.Sigla + "','" + oPais.Ddi + "','" + oPais.Moeda + "')";
             }
-            else 
+            else
                 msql = "UPDATE PAISES SET PAIS='" + oPais.Pais + "', SIGLA='" + oPais.Sigla + "', DDI='" + oPais.Ddi + "', MOEDA='" + oPais.Moeda + "' WHERE CODIGO=" + oPais.codigo;
 
-            using (SqlCommand cmd = new SqlCommand(msql, cnn ))
+            using (SqlCommand cmd = new SqlCommand(msql, cnn))
             {
                 cmd.Parameters.AddWithValue("@PAIS", oPais.Pais);
                 cmd.Parameters.AddWithValue("@SIGLA", oPais.Sigla);
@@ -48,7 +49,13 @@ namespace ELP4PAISESS
             }
             return mOk;
         }
-        
+
+        public virtual string Alterar(object obj)
+        {
+            return "";
+        }
+
+
         public virtual List<object> Listar()
         {
             return null;

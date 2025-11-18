@@ -19,7 +19,7 @@ namespace ELP4PAISESS
         {
 
         }
-        public virtual void Incluir ()
+        public virtual void Incluir()
         {
         }
         public virtual void Excluir()
@@ -29,10 +29,10 @@ namespace ELP4PAISESS
         {
         }
 
-        public void CarregaLV() 
+        public virtual void CarregaLV()
         {
         }
-        public  virtual void setFrmCadastro(object obj)
+        public virtual void setFrmCadastro(object obj)
         {
 
         }
@@ -59,6 +59,11 @@ namespace ELP4PAISESS
         protected void btnPesquisar_Click(object sender, EventArgs e)
         {
             Pesquisar();
+        }
+
+        private void ListV_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

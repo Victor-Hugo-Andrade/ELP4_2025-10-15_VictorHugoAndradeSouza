@@ -18,26 +18,28 @@ namespace ELP4PAISESS
                 {
                     return opais;
                 }
-                return null;
-            }
-            }
 
 
-            public  override void Imprimir ()
+            }
+            return null;
+        }
+
+
+        public override void Imprimir()
+        {
+            foreach (var item in alista)
             {
-                foreach (var item in alista)
-                {
 
                 Console.WriteLine($"País: {item.Pais}");
                 Console.WriteLine($"Sigla: {item.Sigla}");
-                Console.WriteLine($"DDI: {item.Ddi}");  
+                Console.WriteLine($"DDI: {item.Ddi}");
                 Console.WriteLine($"Moeda: {item.Moeda}");
             }
         }
 
-        internal void Inserir(Paises obj)
+        public override void Inserir(Paises obj)
         {
-            throw new NotImplementedException();
+            alista.Add(obj);
         }
     }
 }

@@ -11,7 +11,7 @@ namespace ELP4PAISESS
     {
         public static SqlConnection Abrir()
         {
-            string strcnn = @"Data Source=DESKTOP-1H5J6S5\SQLEXPRESS;Initial Catalog=ELP4PAISESS;Integrated Security=True";
+            string strcnn = @"Data Source=(LocalDB)\MSSQLLocalDB;AttachDbFilename=C:\Users\vh200\Music\ELP4PAISESS(1)\ELP4PAISESS\ELP42025.mdf;Integrated Security=True";
             SqlConnection cnn = new SqlConnection(strcnn);
             cnn.Open();
             return cnn;
